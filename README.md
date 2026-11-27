@@ -1,8 +1,12 @@
 ### Hi, I'm Mustafa Kutay 👋
 
-**GTM engineer in Boston.** I build the revenue systems and data that sales, marketing and executive teams run on: Salesforce automation, comp plans, forecasts and the pipelines underneath them.
+**I find the real problem, then ship the fix.** GTM engineer / forward deployed engineer in Boston.
 
-Senior Analytics Engineer at **CarGurus**. Before that: **Formlabs** (sales ops → analytics lead), **Nespresso** and **PatientPop**, working directly with CROs and the C-suite.
+I embed with sales, marketing and executive teams, figure out what's holding revenue back, and build the system that solves it. Since 2019 at CarGurus, Formlabs, Nespresso and PatientPop, working side by side with CROs and the C-suite.
+
+- **$5M+** in upsell opportunities from printer telemetry joined with Salesforce (Formlabs)
+- **~$5M / yr** from a self-training churn model in production (Nespresso)
+- **40+ leads / month** from the company's first sales chatbot (Formlabs)
 
 [Portfolio](https://mkebiclioglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/mkebiclioglu/)
 
@@ -12,16 +16,13 @@ Senior Analytics Engineer at **CarGurus**. Before that: **Formlabs** (sales ops 
 
 #### Open source
 
-| | |
-|---|---|
-| [fauxflake](https://github.com/mkebiclioglu/fauxflake) | dbt + Snowflake CI on DuckDB with synthetic data. No credentials, no warehouse bill. |
-| [formlabs-claude-skills](https://github.com/mkebiclioglu/formlabs-claude-skills) | Prepare and send Formlabs print jobs from Claude Code. With [formlabs-local-mcp](https://github.com/mkebiclioglu/formlabs-local-mcp) and [preform-linux](https://github.com/mkebiclioglu/preform-linux). |
-| [adaptive-wh-bench](https://github.com/mkebiclioglu/adaptive-wh-bench) | Do Snowflake adaptive warehouses win for dbt jobs? 40 cold runs on three public projects. |
-| [saas-incidents](https://github.com/mkebiclioglu/saas-incidents) | Are SaaS and cloud outages going up? Monthly counts from vendors' own status pages, 2020–2026. |
-| [looker-null-preserver-filter](https://github.com/mkebiclioglu/looker-null-preserver-filter) | A Looker Studio filter that keeps null rows so ratio KPIs don't break. |
-| [grind](https://github.com/mkebiclioglu/grind) | Terminal agent for any chat model, with a goal mode that keeps going until the job is done. |
-| [text-to-cad](https://github.com/mkebiclioglu/text-to-cad) | Describe a part in plain English, get a printable STL. |
+- **[fauxflake](https://github.com/mkebiclioglu/fauxflake)**: dbt + Snowflake CI on DuckDB with synthetic data. No credentials, no warehouse bill.
+- **[formlabs-claude-skills](https://github.com/mkebiclioglu/formlabs-claude-skills)**: prepare and send Formlabs 3D print jobs from Claude Code.
+  Built on [formlabs-local-mcp](https://github.com/mkebiclioglu/formlabs-local-mcp) and [preform-linux](https://github.com/mkebiclioglu/preform-linux).
+- **[adaptive-wh-bench](https://github.com/mkebiclioglu/adaptive-wh-bench)**: do Snowflake adaptive warehouses win for dbt jobs? 40 cold runs on three public projects.
+- **[saas-incidents](https://github.com/mkebiclioglu/saas-incidents)**: are SaaS and cloud outages going up? Monthly counts from vendors' own status pages.
+- **[looker-null-preserver-filter](https://github.com/mkebiclioglu/looker-null-preserver-filter)**: a Looker Studio filter that keeps null rows so ratio KPIs don't break.
+- **[grind](https://github.com/mkebiclioglu/grind)**: a terminal agent for any chat model that keeps going until the job is done.
+- **[text-to-cad](https://github.com/mkebiclioglu/text-to-cad)**: describe a part in plain English, get a printable STL.
 
-#### For fun
-
-[Roman dodecahedra](https://mkebiclioglu.github.io/roman-dodecahedra/): an open dataset and hypothesis tests for a 1,800-year-old mystery object.
+<sub>For fun: [Roman dodecahedra](https://mkebiclioglu.github.io/roman-dodecahedra/), an open dataset and hypothesis tests for an unexplained Roman bronze object.</sub>
