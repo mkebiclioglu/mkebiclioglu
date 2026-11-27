@@ -1,4 +1,6 @@
-### Hi, I'm Mustafa Kutay 👋
+### Hi, I'm Kutay 👋
+
+<sub>Mustafa Kutay Ebiclioglu, but everyone calls me Kutay.</sub>
 
 **I find the real problem, then ship the fix.** GTM engineer / forward deployed engineer in Boston.
 
