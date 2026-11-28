@@ -17,7 +17,8 @@ I work in a forward deployed capacity: I embed with sales, marketing and executi
 #### Open source
 
 - **[fauxflake](https://github.com/mkebiclioglu/fauxflake)**: dbt + Snowflake CI on DuckDB with synthetic data. No credentials, no warehouse bill.
-- **[formlabs-claude-skills](https://github.com/mkebiclioglu/formlabs-claude-skills)**: prepare and send Formlabs 3D print jobs from Claude Code, through an MCP server on npm. [![npm downloads](https://img.shields.io/npm/dt/formlabs-local-mcp?label=npm%20downloads&style=flat-square)](https://www.npmjs.com/package/formlabs-local-mcp)
+- **[formlabs-local-mcp](https://github.com/mkebiclioglu/formlabs-local-mcp)**: MCP server for the Formlabs Local API. Prepare and send 3D print jobs from Claude Code, Claude Desktop, Cursor or any MCP client. [![npm downloads](https://img.shields.io/npm/dt/formlabs-local-mcp?label=npm%20downloads&style=flat-square)](https://www.npmjs.com/package/formlabs-local-mcp)
+  - **[formlabs-claude-skills](https://github.com/mkebiclioglu/formlabs-claude-skills)**: the Claude Code plugin built on it, with setup, prep and print skills.
 - **[saas-incidents](https://github.com/mkebiclioglu/saas-incidents)**: are SaaS and cloud outages going up? Monthly counts from vendors' own status pages, 2020–2026.
 
 <sub>For fun: [Roman dodecahedra](https://mkebiclioglu.github.io/roman-dodecahedra/), an open dataset and hypothesis tests for an unexplained Roman bronze object.</sub>
