@@ -1,4 +1,4 @@
-### Hi, I'm Kutay 👋
+### Hi, I'm Kutay
 
 **I find the real problem, then ship the fix.** GTM engineer / forward deployed engineer in Boston.
 
