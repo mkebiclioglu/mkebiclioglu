@@ -1,7 +1,5 @@
 ### Hi, I'm Kutay 👋
 
-<sub>Mustafa Kutay Ebiclioglu, but everyone calls me Kutay.</sub>
-
 **I find the real problem, then ship the fix.** GTM engineer / forward deployed engineer in Boston.
 
 I embed with sales, marketing and executive teams, figure out what's holding revenue back, and build the system that solves it. Since 2019 at CarGurus, Formlabs, Nespresso and PatientPop, working side by side with CROs and the C-suite.
