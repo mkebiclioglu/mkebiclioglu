@@ -21,4 +21,4 @@ I work in a forward deployed capacity: I embed with sales, marketing and executi
   - **[formlabs-claude-skills](https://github.com/mkebiclioglu/formlabs-claude-skills)**: the Claude Code plugin built on it, with setup, prep and print skills.
 - **[saas-incidents](https://github.com/mkebiclioglu/saas-incidents)**: are SaaS and cloud outages going up? Monthly counts from vendors' own status pages, 2020–2026.
 
-<sub>For fun: [Roman dodecahedra](https://mkebiclioglu.github.io/roman-dodecahedra/), an open dataset and hypothesis tests for an unexplained Roman bronze object.</sub>
+<sub>For fun: [Roman dodecahedra](https://mkebiclioglu.github.io/roman-dodecahedra/), an open dataset and hypothesis tests for an unexplained Roman bronze object · [sturgeon-sim2real](https://github.com/mkebiclioglu/sturgeon-sim2real), synthetic underwater footage of Atlantic sturgeon with physics ground truth (Isaac Sim + Cosmos3), and a check of what the AI photorealism step breaks.</sub>
