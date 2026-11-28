@@ -19,12 +19,7 @@ I embed with sales, marketing and executive teams, figure out what's holding rev
 #### Open source
 
 - **[fauxflake](https://github.com/mkebiclioglu/fauxflake)**: dbt + Snowflake CI on DuckDB with synthetic data. No credentials, no warehouse bill.
-- **[formlabs-claude-skills](https://github.com/mkebiclioglu/formlabs-claude-skills)**: prepare and send Formlabs 3D print jobs from Claude Code.
-  Built on [formlabs-local-mcp](https://github.com/mkebiclioglu/formlabs-local-mcp) and [preform-linux](https://github.com/mkebiclioglu/preform-linux).
-- **[adaptive-wh-bench](https://github.com/mkebiclioglu/adaptive-wh-bench)**: do Snowflake adaptive warehouses win for dbt jobs? 40 cold runs on three public projects.
-- **[saas-incidents](https://github.com/mkebiclioglu/saas-incidents)**: are SaaS and cloud outages going up? Monthly counts from vendors' own status pages.
-- **[looker-null-preserver-filter](https://github.com/mkebiclioglu/looker-null-preserver-filter)**: a Looker Studio filter that keeps null rows so ratio KPIs don't break.
-- **[grind](https://github.com/mkebiclioglu/grind)**: a terminal agent for any chat model that keeps going until the job is done.
-- **[text-to-cad](https://github.com/mkebiclioglu/text-to-cad)**: describe a part in plain English, get a printable STL.
+- **[formlabs-claude-skills](https://github.com/mkebiclioglu/formlabs-claude-skills)**: prepare and send Formlabs 3D print jobs from Claude Code, through an MCP server on npm. [![npm downloads](https://img.shields.io/npm/dt/formlabs-local-mcp?label=npm%20downloads&style=flat-square)](https://www.npmjs.com/package/formlabs-local-mcp)
+- **[saas-incidents](https://github.com/mkebiclioglu/saas-incidents)**: are SaaS and cloud outages going up? Monthly counts from vendors' own status pages, 2020–2026.
 
 <sub>For fun: [Roman dodecahedra](https://mkebiclioglu.github.io/roman-dodecahedra/), an open dataset and hypothesis tests for an unexplained Roman bronze object.</sub>
