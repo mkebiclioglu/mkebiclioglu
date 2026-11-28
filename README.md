@@ -1,8 +1,8 @@
 ### Hi, I'm Kutay
 
-**I find the real problem, then ship the fix.** GTM engineer / forward deployed engineer in Boston.
+**I find the real problem, then ship the fix.** Forward deployed engineer with a GTM background, in Boston.
 
-I embed with sales, marketing and executive teams, figure out what's holding revenue back, and build the system that solves it. Since 2019 at CarGurus, Formlabs, Nespresso and PatientPop, working side by side with CROs and the C-suite.
+I work in a forward deployed capacity: I embed with sales, marketing and executive teams, figure out what's holding revenue back, and ship the system that solves it. Since 2019 at CarGurus, Formlabs, Nespresso and PatientPop, working side by side with CROs and the C-suite.
 
 - **$5M+** in upsell opportunities from printer telemetry joined with Salesforce (Formlabs)
 - **~$5M / yr** from a self-training churn model in production (Nespresso)
