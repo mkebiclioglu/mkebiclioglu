@@ -4,9 +4,9 @@
 
 I work in a forward deployed capacity: I embed with sales, marketing and executive teams, figure out what's holding revenue back, and ship the system that solves it. Since 2019 at CarGurus, Formlabs, Nespresso and PatientPop, working side by side with CROs and the C-suite.
 
-- **$5M+** in upsell opportunities from printer telemetry joined with Salesforce (Formlabs)
-- **~$5M / yr** from a self-training churn model in production (Nespresso)
-- **40+ leads / month** from the company's first sales chatbot (Formlabs)
+- **~$5M a year** in incremental revenue from a self-training churn model I put in production (Nespresso)
+- **50% OPEX reduction** over two years, driven by expense reporting I built and reviewed monthly with the C-suite (Formlabs)
+- **Six-figure annual savings** on the data warehouse from query profiling, plus CI that catches problems before production (CarGurus)
 
 [Portfolio](https://mkebiclioglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/mkebiclioglu/)
 
