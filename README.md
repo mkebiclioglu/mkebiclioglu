@@ -1,29 +1,26 @@
-### Hi, I'm Kutay
+# Hi, I’m Kutay
 
-**I find the real problem, then ship the fix.** Forward deployed engineer with a GTM background, in Boston.
+I’m a Senior Data Analytics Engineer at CarGurus in Boston. I work on the pipelines behind dealer products and build tools to catch bad SQL before it reaches production.
 
-I work in a forward deployed capacity: I embed with sales, marketing and executive teams, figure out what's holding revenue back, and ship the system that solves it. Since 2019 at CarGurus, Formlabs, Nespresso and PatientPop, working side by side with CROs and the C-suite.
-
-- **~$5M a year** in incremental revenue from a self-training churn model I put in production (Nespresso)
-- **50% OPEX reduction** over two years, driven by expense reporting I built and reviewed monthly with the C-suite (Formlabs)
-- **Six-figure annual savings** on the data warehouse from query profiling, plus CI that catches problems before production (CarGurus)
+I started out preparing sales quotes. At Formlabs, I joined printer usage data to Salesforce so reps could see which customers might need another printer. That work surfaced more than $5M in potential sales. At Nespresso, I built a model that helped the team spot customers at risk of leaving, bringing in about $5M in incremental revenue a year.
 
 [Portfolio](https://mkebiclioglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/mkebiclioglu/)
 
-#### Building
+## What I’m building
 
-- **[CompSlate](https://compslate.com)**: sales compensation for small teams, run from chat. Live.
+**[CompSlate](https://compslate.com)** helps small sales teams calculate commissions. Describe a plan in chat, then trace a rep’s payout back to the deals and rates that produced it.
 
-#### Open source
+| Project | What you can do |
+| --- | --- |
+| [fauxflake](https://github.com/mkebiclioglu/fauxflake) | Run a Snowflake dbt project locally on synthetic data and see which rows change in a pull request. |
+| [Snowflake warehouse benchmark](https://github.com/mkebiclioglu/adaptive-wh-bench) | Compare runtime and credits across 40 cold dbt runs. See how the answer changes with auto-suspend. |
+| [Formlabs Local MCP](https://github.com/mkebiclioglu/formlabs-local-mcp) | Turn an STL into a supported print job. Start with the [Claude Code plugin](https://github.com/mkebiclioglu/formlabs-claude-skills) or run [PreFormServer on Linux](https://github.com/mkebiclioglu/preform-linux). |
+| [grind](https://github.com/mkebiclioglu/grind) | Give a terminal agent a coding task, review its commands and resume the session later. |
+| [Looker Studio filter](https://github.com/mkebiclioglu/looker-null-preserver-filter) | Filter a chart by category while keeping rows that have no category. |
 
-- **[fauxflake](https://github.com/mkebiclioglu/fauxflake)**: dbt + Snowflake CI on DuckDB with synthetic data. No credentials, no warehouse bill.
-- **[formlabs-local-mcp](https://github.com/mkebiclioglu/formlabs-local-mcp)**: MCP server for the Formlabs Local API. Prepare and send 3D print jobs from Claude Code, Claude Desktop, Cursor or any MCP client. [![npm downloads](https://img.shields.io/npm/dt/formlabs-local-mcp?label=npm%20downloads&style=flat-square)](https://www.npmjs.com/package/formlabs-local-mcp)
-  - **[formlabs-claude-skills](https://github.com/mkebiclioglu/formlabs-claude-skills)**: the Claude Code plugin built on it, with setup, prep and print skills.
-- **[saas-incidents](https://github.com/mkebiclioglu/saas-incidents)**: are SaaS and cloud outages going up? Monthly counts from vendors' own status pages, 2020–2026.
+## Questions I’ve explored
 
-#### Open datasets
-
-- **[OttomanLedger](https://github.com/mkebiclioglu/ottoman-ledger)**: Istanbul's Ottoman court registers (kadı sicilleri, 1557–1884) turned into one event-level table of people, places, money and dates, with Turkish and English translations. Released register by register. [![HF downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Fmkebiclioglu%2Fottoman-ledger%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=HF%20downloads&style=flat-square)](https://huggingface.co/datasets/mkebiclioglu/ottoman-ledger)
-- **[Roman dodecahedra](https://mkebiclioglu.github.io/roman-dodecahedra/)**: an open dataset and hypothesis tests for an unexplained Roman bronze object. [![HF downloads](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fdatasets%2Fmkebiclioglu%2Froman-dodecahedra%3Fexpand%3DdownloadsAllTime&query=%24.downloadsAllTime&label=HF%20downloads&style=flat-square)](https://huggingface.co/datasets/mkebiclioglu/roman-dodecahedra)
-
-<sub>For fun: [sturgeon-sim2real](https://github.com/mkebiclioglu/sturgeon-sim2real), a proof of concept for synthetic underwater footage of Atlantic sturgeon with physics ground truth (Isaac Sim + Cosmos3), and a check of what the AI photorealism step breaks.</sub>
+- **[Are vendors reporting more incidents?](https://github.com/mkebiclioglu/saas-incidents)** I counted monthly status posts from the same 36 SaaS and cloud providers from 2020 through October 2026.
+- **[What did Istanbul’s Ottoman courts record?](https://github.com/mkebiclioglu/ottoman-ledger)** OttomanLedger links people, places and payments to published transcriptions, with machine translations in Turkish and English. [Browse the data](https://huggingface.co/datasets/mkebiclioglu/ottoman-ledger)
+- **[What were Roman dodecahedra for?](https://github.com/mkebiclioglu/roman-dodecahedra)** I tested 25 explanations against 138 finds. [Explore the map](https://mkebiclioglu.github.io/roman-dodecahedra/) · [Download the catalogue](https://huggingface.co/datasets/mkebiclioglu/roman-dodecahedra)
+- **[Can you trust the labels on AI-enhanced underwater footage?](https://github.com/mkebiclioglu/sturgeon-sim2real)** In a simulation of Atlantic sturgeon, a detector picked up a second fish in three enhanced frames.
