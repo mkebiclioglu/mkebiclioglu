@@ -1,14 +1,16 @@
 # Hi, I’m Kutay
 
-I’m a Senior Data Analytics Engineer at CarGurus in Boston. I work on the pipelines behind dealer products and build tools to catch bad SQL before it reaches production.
+**I build technology for go-to-market teams.** I’ve spent seven years working with sales and marketing leaders on forecasting, compensation and retention. My background is in startup analytics. I led sales and service analytics at Formlabs and built Salesforce automation at PatientPop.
 
-I started out preparing sales quotes. At Formlabs, I joined printer usage data to Salesforce so reps could see which customers might need another printer. That work surfaced more than $5M in potential sales. At Nespresso, I built a model that helped the team spot customers at risk of leaving, bringing in about $5M in incremental revenue a year.
+At Formlabs, I connected printer usage data to Salesforce so reps could see which accounts were nearing capacity. That surfaced **over $5M in upsell opportunities**. At Nespresso, I built a churn model that helped the retention team generate **about $5M in additional revenue a year**.
+
+Today I’m a Senior Data Analytics Engineer at CarGurus in Boston. I build data pipelines for dealer products and tools that catch errors before deployment.
 
 [Portfolio](https://mkebiclioglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/mkebiclioglu/)
 
-## What I’m building
+## Selected projects
 
-**[CompSlate](https://compslate.com)** helps small sales teams calculate commissions. Describe a plan in chat, then trace a rep’s payout back to the deals and rates that produced it.
+I’m building **[CompSlate](https://compslate.com)** so sales reps can see how their commissions are calculated. Managers describe the plan in chat, and reps can trace each payout back to the deals and rates behind it.
 
 | Project | What you can do |
 | --- | --- |
