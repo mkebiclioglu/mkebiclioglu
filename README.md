@@ -1,24 +1,26 @@
-# Hi, I’m Kutay
+# Mustafa Kutay Ebiclioglu
 
-I’m currently a Senior Data Analytics Engineer at CarGurus. Previously, I led analytics for the sales and customer service teams at Formlabs.
+**Senior Data Analytics Engineer at CarGurus** · Boston, MA
+
+Previously led sales and customer service analytics at Formlabs, working directly with the Chief Revenue Officer and VP of Strategy.
 
 [Portfolio](https://mkebiclioglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/mkebiclioglu/)
 
 ## Selected projects
 
-I’m building **[CompSlate](https://compslate.com)** so sales reps can see how their commissions are calculated. Managers describe the plan in chat, and reps can trace each payout back to the deals and rates behind it.
+**[CompSlate](https://compslate.com)** helps sales teams calculate commissions and trace each payout back to individual deals and rates.
 
-| Project | What you can do |
+| Project | Description |
 | --- | --- |
-| [fauxflake](https://github.com/mkebiclioglu/fauxflake) | Run a Snowflake dbt project locally on synthetic data and see which rows change in a pull request. |
-| [Snowflake warehouse benchmark](https://github.com/mkebiclioglu/adaptive-wh-bench) | Compare runtime and credits across 40 cold dbt runs. See how the answer changes with auto-suspend. |
-| [Formlabs Local MCP](https://github.com/mkebiclioglu/formlabs-local-mcp) | Turn an STL into a supported print job. Start with the [Claude Code plugin](https://github.com/mkebiclioglu/formlabs-claude-skills) or run [PreFormServer on Linux](https://github.com/mkebiclioglu/preform-linux). |
-| [grind](https://github.com/mkebiclioglu/grind) | Give a terminal agent a coding task, review its commands and resume the session later. |
-| [Looker Studio filter](https://github.com/mkebiclioglu/looker-null-preserver-filter) | Filter a chart by category while keeping rows that have no category. |
+| [fauxflake](https://github.com/mkebiclioglu/fauxflake) | Local testing for Snowflake dbt projects, with synthetic data and row-level comparisons. |
+| [Snowflake warehouse benchmark](https://github.com/mkebiclioglu/adaptive-wh-bench) | Runtime and credit usage across 40 dbt runs on standard and adaptive warehouses. |
+| [Formlabs Local MCP](https://github.com/mkebiclioglu/formlabs-local-mcp) | 3D print preparation and submission through MCP. Includes a [Claude Code plugin](https://github.com/mkebiclioglu/formlabs-claude-skills) and support for [PreFormServer on Linux](https://github.com/mkebiclioglu/preform-linux). |
+| [grind](https://github.com/mkebiclioglu/grind) | A terminal coding agent with command approvals and resumable sessions. |
+| [Looker Studio filter](https://github.com/mkebiclioglu/looker-null-preserver-filter) | A category filter that keeps rows with missing values. |
 
-## Questions I’ve explored
+## Research and datasets
 
-- **[Are vendors reporting more incidents?](https://github.com/mkebiclioglu/saas-incidents)** I counted monthly status posts from the same 36 SaaS and cloud providers from 2020 through October 2026.
-- **[What did Istanbul’s Ottoman courts record?](https://github.com/mkebiclioglu/ottoman-ledger)** OttomanLedger links people, places and payments to published transcriptions, with machine translations in Turkish and English. [Browse the data](https://huggingface.co/datasets/mkebiclioglu/ottoman-ledger)
-- **[What were Roman dodecahedra for?](https://github.com/mkebiclioglu/roman-dodecahedra)** I tested 25 explanations against 138 finds. [Explore the map](https://mkebiclioglu.github.io/roman-dodecahedra/) · [Download the catalogue](https://huggingface.co/datasets/mkebiclioglu/roman-dodecahedra)
-- **[Can you trust the labels on AI-enhanced underwater footage?](https://github.com/mkebiclioglu/sturgeon-sim2real)** In a simulation of Atlantic sturgeon, a detector picked up a second fish in three enhanced frames.
+- **[SaaS incidents](https://github.com/mkebiclioglu/saas-incidents)** Monthly incident counts from 36 SaaS and cloud providers, January 2020 through October 2026.
+- **[OttomanLedger](https://github.com/mkebiclioglu/ottoman-ledger)** Istanbul’s Ottoman court records from 1513 to 1884, with machine translations in modern Turkish and English. [Browse the data](https://huggingface.co/datasets/mkebiclioglu/ottoman-ledger)
+- **[Roman dodecahedra](https://github.com/mkebiclioglu/roman-dodecahedra)** An analysis of 25 proposed uses based on 138 recorded finds. [Explore the map](https://mkebiclioglu.github.io/roman-dodecahedra/) · [Download the catalogue](https://huggingface.co/datasets/mkebiclioglu/roman-dodecahedra)
+- **[Synthetic underwater footage](https://github.com/mkebiclioglu/sturgeon-sim2real)** A study of how AI video enhancement affects fish counts and outlines in two simulated Atlantic sturgeon clips.
