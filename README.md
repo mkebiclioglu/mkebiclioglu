@@ -1,10 +1,6 @@
 # Hi, I’m Kutay
 
-**I build technology for go-to-market teams.** I’ve spent seven years working with sales and marketing leaders on forecasting, compensation and retention. My background is in startup analytics. I led sales and service analytics at Formlabs and built Salesforce automation at PatientPop.
-
-At Formlabs, I connected printer usage data to Salesforce so reps could see which accounts were nearing capacity. That surfaced **over $5M in upsell opportunities**. At Nespresso, I built a churn model that helped the retention team generate **about $5M in additional revenue a year**.
-
-Today I’m a Senior Data Analytics Engineer at CarGurus in Boston. I build data pipelines for dealer products and tools that catch errors before deployment.
+I’m currently a Senior Data Analytics Engineer at CarGurus. Previously, I led analytics for the sales and customer service teams at Formlabs.
 
 [Portfolio](https://mkebiclioglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/mkebiclioglu/)
 
