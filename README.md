@@ -4,7 +4,7 @@
 
 Previously led sales and customer service analytics at Formlabs, working directly with the Chief Revenue Officer and VP of Strategy.
 
-[Portfolio](https://mkebiclioglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/mkebiclioglu/)
+[Portfolio](https://mkebiclioglu.github.io/) · [LinkedIn](https://www.linkedin.com/in/mkebiclioglu/) · [Hugging Face](https://huggingface.co/mkebiclioglu)
 
 ## Selected projects
 
